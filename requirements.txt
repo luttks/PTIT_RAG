@@ -1,0 +1,8 @@
+python-dotenv
+psycopg2-binary
+sentence-transformers
+transformers
+torch
+einops
+chromadb==0.4.24
+numpy
