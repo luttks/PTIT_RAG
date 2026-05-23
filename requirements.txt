@@ -6,3 +6,5 @@ torch
 einops
 chromadb==0.4.24
 numpy
+tqdm
+matplotlib
